@@ -43,14 +43,14 @@
 <br>
 <div align="center">
   <a href="https://github-stats-extended.vercel.app/frontend">
-    <img align="left" width="390" src="https://github-stats-extended.vercel.app/api?username=DatJB&show_icons=true&include_all_commits=true&theme=dark-github-repocard&hide_border=true" alt="GitHub Stats" />
+    <img align="left" width="390" src="https://github-stats-extended.vercel.app/api?username=DatJB&show_icons=true&include_all_commits=true&theme=dark_github_repocard&hide_border=true" alt="GitHub Stats" />
   </a>
   <!-- <a href="https://github.com/denvercoder1/github-readme-streak-stats">
     <img align="right" width="390" src="https://streak-stats.demolab.com/?user=DatJB&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=58a6ff&sideLabels=58a6ff&dates=c9d1d9" alt="GitHub Streak" /> -->
    <a href="https://git.io/streak-stats">
     <img
       align="right" height="160"
-      src="https://streak-stats.demolab.com/?user=DatJB&theme=react&hide_border=true"
+      src="https://streak-stats.demolab.com/?user=DatJB&theme=dark_github_repocard&hide_border=true"
       alt="GitHub Streak"
     />
   </a>
@@ -61,7 +61,7 @@
 
 <div align="center">
   <a href="[https://github.com/anuraghazra/github-readme-stats](https://github-stats-extended.vercel.app/frontend)">
-    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=DatJB&langs_count=4&hide_values=true&theme=react&&hide_border=true" alt="Top Languages" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=DatJB&langs_count=4&hide_values=true&theme=dark_github_repocard&&hide_border=true" alt="Top Languages" />
   </a>
 </div>
 <br />
@@ -75,18 +75,18 @@
 <br>
 <p align="center">
   <a href="https://github.com/DatJB/soundbook-social-network">
-    <img width="48%" src="https://github-stats-extended.vercel.app/api/pin?username=DatJB&repo=DatJB%2Fsoundbook-social-network&disable_animations=false&theme=react&hide_border=true" alt="Soundbook" />
+    <img width="48%" src="https://github-stats-extended.vercel.app/api/pin?username=DatJB&repo=DatJB%2Fsoundbook-social-network&disable_animations=false&theme=dark_github_repocard&hide_border=true" alt="Soundbook" />
   </a>
   &nbsp;
   <a href="https://github.com/DatJB/karaoke-management-system">
-    <img width="48%" src="https://github-stats-extended.vercel.app/api/pin?username=DatJB&repo=DatJB%2Fkaraoke-management-system&disable_animations=false&theme=react&hide_border=true" alt="Karaoke System" />
+    <img width="48%" src="https://github-stats-extended.vercel.app/api/pin?username=DatJB&repo=DatJB%2Fkaraoke-management-system&disable_animations=false&theme=dark_github_repocard&hide_border=true" alt="Karaoke System" />
   </a>
 </p>
 <br/>
 
 <p align="center">
   <a href="https://github.com/DatJB/weather-app">
-    <img width="48%" src="https://github-stats-extended.vercel.app/api/pin?username=DatJB&repo=DatJB%2Fweather-app&disable_animations=false&theme=react&hide_border=true" alt="Weather App" />
+    <img width="48%" src="https://github-stats-extended.vercel.app/api/pin?username=DatJB&repo=DatJB%2Fweather-app&disable_animations=false&theme=dark_github_repocard&hide_border=true" alt="Weather App" />
   </a>
   
 </p>
