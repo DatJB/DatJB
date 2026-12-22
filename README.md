@@ -59,12 +59,12 @@
 <br clear="both" />
 <br />
 
-<!-- <div align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=DatJB&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" />
+<div align="center">
+  <a href="[https://github.com/anuraghazra/github-readme-stats](https://github-stats-extended.vercel.app/frontend)">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=DatJB&langs_count=4&hide_values=true&theme=react&&hide_border=true" alt="Top Languages" />
   </a>
 </div>
-<br /> -->
+<br />
 
 <div align="center">
   <img src="https://github-readme-activity-graph-seven-kohl.vercel.app/graph?username=DatJB&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&hide_border=true" width="100%" alt="Activity Graph"/>
@@ -75,18 +75,18 @@
 <br>
 <p align="center">
   <a href="https://github.com/DatJB/soundbook-social-network">
-    <img width="48%" src="https://github-readme-stats.shion.dev/api/pin/?username=DatJB&repo=soundbook-social-network&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&border_radius=10&v=1" alt="Soundbook" />
+    <img width="48%" src="https://github-stats-extended.vercel.app/api/pin?username=DatJB&repo=DatJB%2Fsoundbook-social-network&disable_animations=false&theme=react&hide_border=true" alt="Soundbook" />
   </a>
   &nbsp;
   <a href="https://github.com/DatJB/karaoke-management-system">
-    <img width="48%" src="https://github-readme-stats.shion.dev/api/pin/?username=DatJB&repo=karaoke-management-system&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&border_radius=10&v=1" alt="Karaoke System" />
+    <img width="48%" src="https://github-stats-extended.vercel.app/api/pin?username=DatJB&repo=DatJB%2Fkaraoke-management-system&disable_animations=false&theme=react&hide_border=true" alt="Karaoke System" />
   </a>
 </p>
 <br/>
 
 <p align="center">
   <a href="https://github.com/DatJB/weather-app">
-    <img width="48%" src="https://github-readme-stats.shion.dev/api/pin/?username=DatJB&repo=weather-app&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&border_radius=10&v=1" alt="Weather App" />
+    <img width="48%" src="https://github-stats-extended.vercel.app/api/pin?username=DatJB&repo=DatJB%2Fweather-app&disable_animations=false&theme=react&hide_border=true" alt="Weather App" />
   </a>
   
 </p>
