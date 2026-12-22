@@ -88,7 +88,10 @@
   <a href="https://github.com/DatJB/weather-app">
     <img width="48%" src="https://github-stats-extended.vercel.app/api/pin?username=DatJB&repo=DatJB%2Fweather-app&disable_animations=false&theme=react&hide_border=true" alt="Weather App" />
   </a>
-  
+  &nbsp;
+  <a href="https://github.com/DatJB/hospital-web">
+    <img width="48%" src="https://github-stats-extended.vercel.app/api/pin?username=DatJB&repo=DatJB%2Fhospital-web&disable_animations=false&theme=reactt&hide_border=true" alt="Karaoke System" />
+  </a>
 </p>
 <br>
 
