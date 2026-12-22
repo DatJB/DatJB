@@ -50,7 +50,7 @@
    <a href="https://git.io/streak-stats">
     <img
       align="right" height="160"
-      src="https://streak-stats.demolab.com/?user=DatJB&theme=react&hide_border=true"
+      src="https://streak-stats.demolab.com/?user=DatJB&theme=react&hide_border=false"
       alt="GitHub Streak"
     />
   </a>
@@ -59,15 +59,15 @@
 <br clear="both" />
 <br />
 
-<div align="center">
+<!-- <div align="center">
   <a href="https://github.com/anuraghazra/github-readme-stats">
     <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=DatJB&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" />
   </a>
 </div>
-<br />
+<br /> -->
 
 <div align="center">
-  <img src="https://github-readme-activity-graph-seven-kohl.vercel.app/graph?username=DatJB&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&hide_border=false" width="100%" alt="Activity Graph"/>
+  <img src="https://github-readme-activity-graph-seven-kohl.vercel.app/graph?username=DatJB&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&hide_border=true" width="100%" alt="Activity Graph"/>
 </div>
 <br>
 
