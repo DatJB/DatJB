@@ -71,7 +71,7 @@
 </div>
 <br>
 
-<h2 align="center">👨‍💻 Top Projects 👨‍💻</h2>
+<!-- <h2 align="center">👨‍💻 Top Projects 👨‍💻</h2>
 <br>
 <p align="center">
   <a href="https://github.com/DatJB/soundbook-social-network">
@@ -92,7 +92,7 @@
   <a href="https://github.com/DatJB/hospital-web">
     <img width="48%" src="https://github-stats-extended.vercel.app/api/pin?username=DatJB&repo=DatJB%2Fhospital-web&disable_animations=false&theme=reactt&hide_border=true" alt="Karaoke System" />
   </a>
-</p>
+</p> -->
 <br>
 
 <h2 align="center">🐍 Contribution Snake 🐍</h2>
